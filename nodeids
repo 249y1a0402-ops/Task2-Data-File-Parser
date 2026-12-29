@@ -1,0 +1,10 @@
+[
+  "tests/test_checksum.py::ChecksumTests::test_one_changed_digit_changes_checksum",
+  "tests/test_checksum.py::ChecksumTests::test_real_line_from_sample",
+  "tests/test_checksum.py::ChecksumTests::test_spec_worked_example",
+  "tests/test_sample.py::SampleFileTests::test_accepted_records_match_expected",
+  "tests/test_sample.py::SampleFileTests::test_growers_loaded",
+  "tests/test_sample.py::SampleFileTests::test_header",
+  "tests/test_sample.py::SampleFileTests::test_no_warnings_on_clean_file",
+  "tests/test_sample.py::SampleFileTests::test_rejects_match_expected"
+]
